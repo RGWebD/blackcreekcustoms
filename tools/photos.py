@@ -41,6 +41,10 @@ P=[
  (32,'flag-wall-mural',[],None),
 ]
 os.makedirs(OUT,exist_ok=True)
+WB='/workspace/lead6/wb'
+for f,name in [('s20201123.jpg','hvac-van-wrap'),('s20220113.jpg','bbq-catering-van-wrap'),('s2020b.jpg','grocery-delivery-van-wrap')]:
+  im=Image.open(f'{WB}/{f}').convert('RGB'); im=im.resize((1600,round(im.height*1600/im.width)),Image.LANCZOS); im.save(f'{OUT}/{name}.webp','WEBP',quality=74,method=6); print(name,im.size)
+
 for i,name,bl,crop in P:
   im=Image.open(f'{SRC}/{i}.jpg').convert('RGB')
   for box,r,f,el in bl: im=blur(im,box,r,f,el)

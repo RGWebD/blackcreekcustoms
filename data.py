@@ -66,5 +66,8 @@ PH={
  'wholesale':G('wholesale-parts-van-wrap','Window-perf photo graphics and lettering on a parts delivery van','fleet'),
  'dreamette':G('dreamette-window-graphics','Full storefront window graphics for an ice cream shop','storefronts'),
  'luke':G('gift-shop-dimensional-letters','Raised lettering on an arched entrance for a gift shop','signs'),
+ 'hvac':G('hvac-van-wrap','Full printed wrap on a heating and air conditioning service van (from their original website)','fleet'),
+ 'bbq':G('bbq-catering-van-wrap','Photo-printed wrap on a BBQ catering van outside the Blanding Blvd shop (from their original website)','fleet'),
+ 'grocery':G('grocery-delivery-van-wrap','Bright green wrap on a grocery delivery van (from their original website)','fleet'),
  'mural':G('flag-wall-mural','Large distressed-flag wall graphic installed in a commercial interior','storefronts'),
 }
