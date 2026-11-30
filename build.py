@@ -150,7 +150,7 @@ def rcard(r,cls='rq'):
     return f'<figure class="rcard"><div class="rtop">{st}<span class="age">{r["age"]}</span></div><blockquote class="{cls}"><p>{E(r["t"])}</p></blockquote><figcaption>{E(r["n"])}{" · Local Guide" if r.get("lg") else ""}</figcaption>{rep}</figure>'
 # ---------- pages ----------
 SWATCHES=[('chrome','Color-shift','#b8892c','#5d6066','Gold-to-chrome color-shift film on a luxury sedan hood.'),
- ('hex','Printed pattern','#1d63d6','#0b1a3a','A blue hexagon pattern printed and wrapped on a pickup, shot in the shop.'),
+ ('trailer','Printed trailer','#2b2b2e','#c8102e','A printed wrap on an enclosed trailer for a mobile detailing business.'),
  ('flagtruck','Stars &amp; stripes','#b3202a','#1d2a5c','A flatbed in stars and stripes, parked out front on Blanding Blvd.'),
  ('dc','Hull lettering','#2fd6c9','#141414','Custom “Debt Collector” lettering with a matching DC cowling on a bay boat.'),
  ('van','Full print','#e0267d','#3e8f2f','A full-color printed wrap on an animal shelter cargo van.'),
@@ -173,7 +173,7 @@ def home():
 <div class="liner" aria-hidden="true"><div class="lprint"><span>BLACK CREEK CUSTOMS</span><span>WRAPS ★ SIGNS ★ SHIRTS</span><span>BLACK CREEK CUSTOMS</span><span>MIDDLEBURG · FL</span><span>BLACK CREEK CUSTOMS</span><span>WRAPS ★ SIGNS ★ SHIRTS</span><span>BLACK CREEK CUSTOMS</span><span>MIDDLEBURG · FL</span></div></div>
 <div class="flapw" aria-hidden="true"><div class="flap"></div></div>
 <button class="peeltab" aria-label="Peel back the liner to reveal the wrap">PEEL ↖</button>
-<span class="reg" aria-hidden="true"></span><span class="hcap mono">Real job · printed hex wrap · shot in the shop</span></div>
+<span class="reg" aria-hidden="true"></span><span class="hcap mono">Real job · shot in the shop</span></div>
 </section>
 <div class="mq" aria-hidden="true"><div class="mqt"><span>Vehicle wraps ★ Fleet graphics ★ Boat wraps ★ DOT numbers ★ Window graphics ★ Wall graphics ★ Yard signs ★ Banners ★ Decals ★ Acrylic lettering ★ Business cards ★ Custom shirts ★ </span><span>Vehicle wraps ★ Fleet graphics ★ Boat wraps ★ DOT numbers ★ Window graphics ★ Wall graphics ★ Yard signs ★ Banners ★ Decals ★ Acrylic lettering ★ Business cards ★ Custom shirts ★ </span></div></div>
 <section class="sec ink grain"><div class="bigword" data-p aria-hidden="true">FINISH</div><div class="wrap swgrid"><div class="swcopy"><div class="eyebrow">Pick a finish</div><h2 class="split">Every chip is a <em>real job.</em></h2><p class="lead mut">Tap a swatch to pull up a wrap from their Google photos. No mockups and no stock, just vinyl on vehicles they finished.</p><a class="tlink" href="work.html">See the whole portfolio {I['arrow']}</a></div>{swatch_board()}</div></section>
@@ -197,7 +197,7 @@ def home():
 <a class="teaser tcard rv" href="work.html">{img('uncharted')}<span class="tt"><b>Our Work</b><i>Filter the portfolio by type</i></span></a>
 <a class="teaser tcard rv" href="about.html">{img('store')}<span class="tt"><b>About &amp; Visit</b><i>The shop on Blanding Blvd</i></span></a>
 </div></div></section>
-{cta_band('dc')}'''
+{cta_band('roof')}'''
     return page('index.html',f'{NAME} | Vehicle Wraps, Boat Wraps, Signs & Shirts in Middleburg, FL','Vehicle and boat wraps, fleet graphics and DOT numbers, signs, banners, window graphics and custom shirts from Black Creek Customs in Middleburg, FL. Rated 5.0 from 60 Google reviews.',body,ld,'home')
 def services():
     secs=''
@@ -215,7 +215,7 @@ def services():
 <div class="tl"><div class="rail" aria-hidden="true"><svg class="wrinkle" viewBox="0 0 40 1000" preserveAspectRatio="none"><path d="M20 0 C 30 40, 10 80, 20 120 S 30 200, 20 240 S 8 320, 20 360 S 32 440, 20 480 S 10 560, 20 600 S 30 680, 20 720 S 8 800, 20 840 S 30 920, 20 1000"/></svg><div class="smooth"></div><div class="squeegee"><svg viewBox="0 0 60 36"><rect x="2" y="8" width="56" height="20" rx="4"/><rect x="2" y="24" width="56" height="6" rx="2" class="edge"/></svg></div></div><ol class="steps">{steps}</ol></div></div></section>'''
     body+=cta_band('flagtruck')
     return page('services.html',f'Services: Vehicle & Boat Wraps, DOT Numbers, Signs, Banners, Shirts | {NAME}','Vehicle wraps and fleet graphics, DOT numbers, boat wraps, building and yard signs, window and wall graphics, banners and decals, custom shirts and business cards from Black Creek Customs in Middleburg, FL.',body,ld)
-GALLERY=[('hex','vehicles'),('chrome','vehicles'),('early','vehicles'),('shoptruck','vehicles'),('flagtruck','fleet'),('rush','fleet'),('rushcare','fleet'),('roof','fleet'),('van','fleet'),('vanrear','fleet'),('trailer','fleet'),('icecream','fleet'),('wholesale','fleet'),('uncharted','boats'),('dc','boats'),('barge','boats'),('bargeyard','boats'),('dreamette','storefronts'),('mural','storefronts'),('luke','signs'),('plaque','signs'),('showroom','signs'),('printer','shop'),('lam','shop')]
+GALLERY=[('hex','vehicles'),('chrome','vehicles'),('early','vehicles'),('shoptruck','vehicles'),('flagtruck','fleet'),('rush','fleet'),('rushcare','fleet'),('roof','fleet'),('vanrear','fleet'),('trailer','fleet'),('icecream','fleet'),('wholesale','fleet'),('uncharted','boats'),('dc','boats'),('barge','boats'),('bargeyard','boats'),('dreamette','storefronts'),('mural','storefronts'),('luke','signs'),('plaque','signs'),('showroom','signs'),('printer','shop'),('lam','shop')]
 def work():
     fl=''.join(f'<button data-f="{f}" aria-pressed="{str(f=="all").lower()}">{l}</button>' for f,l in [('all','All'),('vehicles','Cars &amp; trucks'),('fleet','Fleet &amp; trailers'),('boats','Boats'),('storefronts','Windows &amp; walls'),('signs','Signs'),('shop','In the shop')])
     gi=''.join(f'<button class="gi" data-tags="{t}" data-full="img/{PH[k]["f"]}.webp">{img(k)}<span>{E(PH[k]["a"])}</span></button>' for k,t in GALLERY)

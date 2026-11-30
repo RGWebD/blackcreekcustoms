@@ -108,7 +108,7 @@ a.src:hover{opacity:1;color:var(--mag)}
 .flap{position:absolute;inset:0;clip-path:polygon(0 0,0 0,0 0)}
 .peeltab{position:absolute;right:14px;bottom:14px;z-index:5;font:700 12px var(--fm);letter-spacing:.14em;background:var(--yel);color:var(--ink);border:0;border-radius:3px;padding:9px 12px;cursor:grab;touch-action:none;transition:opacity .4s}
 .revealed .peeltab{opacity:0;pointer-events:none}
-.hcap{position:absolute;left:0;bottom:-30px;color:var(--steel);font-size:11px}
+.hcap{position:absolute;left:0;bottom:-28px;color:var(--steel);font-size:11px;white-space:nowrap}
 .hstage .liner,.hstage .flapw{transition:none}
 .no-peel .liner,.no-peel .flapw,.no-peel .peeltab{display:none}
 @media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:96px;gap:46px}.hstage{order:-1;margin:0 4px}.htitle{font-size:clamp(60px,20vw,100px)}}
