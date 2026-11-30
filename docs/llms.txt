@@ -1,0 +1,25 @@
+# Black Creek Customs
+> Wrap, sign and print shop in Middleburg, Florida. Vehicle wraps and fleet graphics, DOT numbers, boat wraps and hull lettering, signs, banners, window and wall graphics, decals, custom shirts and hats, business cards and print. Locally owned, est. 2015. Rated 5.0 from 60 Google reviews.
+
+- Address: 2747 Blanding Blvd #103, Middleburg, FL 32068
+- Phone: (904) 351-8776
+- Hours: Monday–Friday 9 AM–5 PM; closed Saturday and Sunday (per Google listing)
+- Payments: checks, credit cards, debit cards. In-store shopping and in-store pickup. Wheelchair-accessible entrance and parking.
+- Google Maps: https://www.google.com/maps/place/Black+Creek+Customs/@30.0589526,-81.8780179,17z/data=!4m6!3m5!1s0x88e5dd5f1bf706fb:0xa80f9405febd19e9!8m2!3d30.0589526!4d-81.8780179!16s%2Fg%2F1ptw924sp
+- Facebook (as linked from their former website): https://www.facebook.com/blackcreekcustoms/
+- Instagram (as linked from their former website): https://www.instagram.com/blackcreek.customs/
+
+## Pages
+- [Home](https://rgwebd.github.io/blackcreekcustoms/): overview, finish selector of real jobs, reviews
+- [Services](https://rgwebd.github.io/blackcreekcustoms/services.html): vehicle wraps & fleet graphics; DOT numbers & magnets; boat wraps; signs; window & wall graphics; banners, decals & large-format print; shirts & hats; business cards & print. Each with its source.
+- [Our Work](https://rgwebd.github.io/blackcreekcustoms/work.html): filterable photo portfolio
+- [Reviews](https://rgwebd.github.io/blackcreekcustoms/reviews.html): 8 Google reviews quoted verbatim plus testimonials from their former website
+- [About & Visit](https://rgwebd.github.io/blackcreekcustoms/about.html): history from their site and state records, shop photos, map, hours
+- [FAQ](https://rgwebd.github.io/blackcreekcustoms/faq.html)
+- [Contact](https://rgwebd.github.io/blackcreekcustoms/contact.html): call, or build a quote request as a text or email
+
+## Notes
+- Their former website (blackcreekcustoms.com) is offline; facts quoted from it come from Internet Archive snapshots (2021–2025).
+- Vinyl brands listed on their former website: 3M, Avery Dennison, Oracal.
+- Some directories list an older address (2070 Palmetto St Ste 1, Middleburg) and Saturday hours; the Google listing above is current.
+- This is a design preview built by RGWebD.
